@@ -7,7 +7,7 @@ IBM Applied Data Science Capstone · Christian Schubert
 
 Can launch characteristics help predict whether a Falcon 9 first stage will land successfully? This project explores historical launches using Python, SQL, interactive maps and a dashboard, then compares four classifiers on the landing outcome. Booster recovery matters because it can enable reuse. The analysis does not estimate launch costs.
 
-[View the capstone presentation](https://docs.google.com/presentation/d/1b3JBMid0SNBAB9B6FdDglHzRTf1t8ByoJYiHKMC5tGo/edit)
+[View the capstone presentation]([https://github.com/CWSchub/CourseraIBM-Course-10-Project-Capstone-/commit/ad509ad34e5ead549a351e3a94789e191c063c73#diff-911c37d14ad0c64eb33335d6a6ea795f2e84fe05f063b980ff61f0bf9c881cd0](https://github.com/CWSchub/CourseraIBM-Course-10-Project-Capstone-/blob/ad509ad34e5ead549a351e3a94789e191c063c73/Data%20Science%20Capstone%20Project%20Report.pdf))
 
 ## Findings
 
